@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b1c">
+<title>КОСМОС — тайны Вселенной</title>
+<style>
+:root{--bg:#080b1c;--panel:#111831;--text:#f4f6ff;--muted:#aeb8d8;--accent:#8c7bff;--cyan:#59d9f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#28356a 0%,#111735 34%,var(--bg) 72%);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6}
+header{position:sticky;top:0;z-index:5;background:#080b1cdd;backdrop-filter:blur(12px);border-bottom:1px solid #ffffff18}
+nav{max-width:1100px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:900;letter-spacing:2px}.brand span{color:var(--cyan)}nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:14px}nav a:hover{color:white}
+.hero{min-height:590px;display:grid;place-items:center;text-align:center;padding:80px 22px 100px;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(2px);pointer-events:none}
+.hero:before{width:340px;height:340px;background:radial-gradient(circle,#7a62ff55,transparent 68%);top:40px;left:-100px}
+.hero:after{width:400px;height:400px;background:radial-gradient(circle,#35d9ff33,transparent 68%);right:-130px;bottom:-100px}
+.hero-content{max-width:780px;position:relative;z-index:1}.eyebrow{color:var(--cyan);letter-spacing:4px;font-size:12px;font-weight:800}.hero h1{font-size:clamp(42px,8vw,82px);line-height:1.02;margin:18px 0;background:linear-gradient(90deg,#fff,#b7c5ff,#78e7ff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{max-width:620px;margin:0 auto 28px;color:var(--muted);font-size:18px}
+.btn{display:inline-block;padding:13px 22px;border-radius:30px;background:linear-gradient(100deg,var(--accent),#4ebfe9);color:white;text-decoration:none;font-weight:800;box-shadow:0 8px 30px #6f68ff44}.orbit{font-size:90px;margin:28px auto 0;filter:drop-shadow(0 0 28px #7f8cff88);animation:float 5s ease-in-out infinite}@keyframes float{50%{transform:translateY(-12px) rotate(5deg)}}
+section{max-width:1100px;margin:auto;padding:64px 22px}.section-title{text-align:center;font-size:clamp(28px,5vw,42px);margin:0 0 12px}.section-sub{text-align:center;color:var(--muted);margin:0 auto 34px;max-width:620px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}.card{background:linear-gradient(145deg,#172142,#0d142a);border:1px solid #ffffff17;border-radius:20px;padding:22px;transition:.2s}.card:hover{transform:translateY(-5px);border-color:#8c7bff88}.planet{font-size:48px}.card h3{margin:8px 0 4px}.card p{color:var(--muted);font-size:14px;margin:0}.fact{display:flex;gap:18px;align-items:center;background:linear-gradient(120deg,#20285a,#14283b);border:1px solid #ffffff18;border-radius:22px;padding:25px}.fact strong{font-size:38px;color:var(--cyan);white-space:nowrap}.fact p{margin:0;color:var(--muted)}
+footer{text-align:center;padding:35px 20px;color:#8994b7;border-top:1px solid #ffffff15;font-size:13px}
+@media(max-width:600px){nav{align-items:flex-start;flex-direction:column}nav a{margin:0 14px 0 0}.hero{min-height:520px}.orbit{font-size:72px}.fact{display:block}.fact strong{display:block;margin-bottom:8px}}
+</style>
+</head>
+<body>
+<header><nav><div class="brand">✦ <span>КОСМОС</span></div><div><a href="#planets">Планеты</a><a href="#facts">Факты</a><a href="#about">О сайте</a></div></nav></header>
+<main>
+<section class="hero">
+ <div class="hero-content">
+  <div class="eyebrow">ПУТЕШЕСТВИЕ ЗА ПРЕДЕЛЫ ЗЕМЛИ</div>
+  <h1>Тайны<br>Вселенной</h1>
+  <p>Отправляйся в виртуальное путешествие по Солнечной системе и открой удивительный мир планет, звёзд и галактик.</p>
+  <a class="btn" href="#planets">Начать путешествие</a>
+  <div class="orbit" aria-label="Планета Сатурн">🪐</div>
+ </div>
+</section>
+<section id="planets">
+ <h2 class="section-title">Планеты Солнечной системы</h2>
+ <p class="section-sub">Познакомься с некоторыми удивительными мирами, которые вращаются вокруг нашего Солнца.</p>
+ <div class="grid">
+  <article class="card"><div class="planet">☿️</div><h3>Меркурий</h3><p>Самая близкая к Солнцу планета. На ней почти нет атмосферы.</p></article>
+  <article class="card"><div class="planet">🟡</div><h3>Венера</h3><p>Очень горячий мир с плотной атмосферой из углекислого газа.</p></article>
+  <article class="card"><div class="planet">🌍</div><h3>Земля</h3><p>Наш дом — единственная известная планета с жизнью.</p></article>
+  <article class="card"><div class="planet">🔴</div><h3>Марс</h3><p>Красная планета, на которой учёные ищут следы древней воды.</p></article>
+  <article class="card"><div class="planet">🟠</div><h3>Юпитер</h3><p>Крупнейшая планета Солнечной системы, газовый гигант.</p></article>
+  <article class="card"><div class="planet">🪐</div><h3>Сатурн</h3><p>Знаменит своими яркими кольцами из льда и каменных частиц.</p></article>
+ </div>
+</section>
+<section id="facts">
+ <h2 class="section-title">Космический факт</h2>
+ <p class="section-sub">Небольшой факт, который поможет взглянуть на космос по-новому.</p>
+ <div class="fact"><strong>8 минут</strong><p>Примерно столько времени требуется солнечному свету, чтобы добраться до Земли. Когда мы смотрим на Солнце, мы видим его таким, каким оно было чуть больше восьми минут назад.</p></div>
+</section>
+<section id="about">
+ <h2 class="section-title">Добро пожаловать во Вселенную</h2>
+ <p class="section-sub">Это наш первый учебный сайт. Его можно постепенно улучшать: добавлять новые страницы, фотографии планет, викторину и собственный логотип.</p>
+ <div style="text-align:center"><a class="btn" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">Наверх ↑</a></div>
+</section>
+</main>
+<footer>© 2026 КОСМОС — учебный проект о Вселенной</footer>
+</body>
+</html>
